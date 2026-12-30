@@ -1,0 +1,9 @@
+# compiled program
+*.exe
+*.o
+klubi
+
+# data saved by the program
+lojtaret.txt
+ndeshjet.txt
+trajneri.txt
